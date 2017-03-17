@@ -1,1 +1,1 @@
-_I'll upload to Chrome Web Store as soon as posibble, so you can easy instal. Wait until i have credit card, and i'll upload._
+Steam External Downloader - by wisnudir
