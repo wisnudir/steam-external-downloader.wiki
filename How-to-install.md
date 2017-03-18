@@ -1,6 +1,9 @@
 I'll show you how to install this extension.
 *Why should i make this tutorial?* because this extension is not available in Chrome Web Store, so you have to install manually, and here is i'll show you how to install. Ok, lets go ahead..
 
+Or you may prefer to learn with video instead? here is:
+[https://youtu.be/bj2eipmlwXc](https://youtu.be/bj2eipmlwXc)
+
 There are two way for install non chrome web store extension, 
 (1) Is just drag and drop to your chrome browser, but... you'll know later
 and the second way (2) load to your chrome via Developer Mode (remomended)
